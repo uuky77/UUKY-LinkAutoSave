@@ -1,0 +1,9 @@
+{
+    "id": "uuky-link-auto-save",
+    "name": "UUKY-LinkAutoSave",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "从粘贴的链接抓取文章全文（含图片、标签、分类），经AI整理后按分类保存到知识库指定文件夹",
+    "author": "User",
+    "isDesktopOnly": true
+}
